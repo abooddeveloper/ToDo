@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #06437a ;
+    margin: 0;
+    padding: 0;
+}
+h1 {
+    color: #fff;
+    margin-top: 20px;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.container{
+    background-color: #06437a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+   
+}
+.todo-container {
+    background-color: #06437a;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 10px 300px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    margin-top: 50px;
+}
+.new-todo {
+   background-color: #06437a ;
+   border: 0.25px solid #71777c ;
+   border-radius: 5px;
+    height: 25px;
+    width: 320px;
+    padding: 5px;
+    margin-right: 10px;
+    color: #fff;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.new-todo:focus {
+    border-color: #f5b041;
+    box-shadow: 0 0 0 2px rgba(245, 176, 65, 0.35);
+}
+.add-todo {
+    background-color:rgb(237, 175, 59) ;
+    border: 0.25px solid #71777c ;
+    border-radius: 5px;
+    width: 50px;
+    height: 25px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-todo:hover {
+    background-color: rgb(205, 146, 35);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    justify-items:left;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #ccccccb5;
+    color: #ffffffd2;
+}
+.todo-text {
+    flex-grow: 1;
+    margin-left: 10px;
+}
+.delete-btn{
+    background-color:rgba(248, 18, 18, 0.783) ;
+    border: 0.25px solid #71777c ;
+    border-radius: 5px;
+    width: 50px;
+    height: 25px;
+    color: #fff;
+    cursor: pointer;
+    padding: 2px;
+    margin-left: 5px;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.delete-btn:hover {
+    background-color: rgba(200, 10, 10, 0.9);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.edit-btn{
+    background-color:rgb(76, 148, 215) ;
+    border: 0.25px solid #71777c ;
+    border-radius: 5px;
+    width: 50px;
+    height: 25px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+
+}
+
+.edit-btn:hover {
+    background-color: rgb(48, 118, 180);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+

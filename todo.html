@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToDo</title>
+    <link rel="stylesheet" href="todo.css" />
+</head>
+
+<body>
+    <!-- container -->
+    <div class="container">
+        <div class="todo-container">
+            <h1>ToDo-List</h1>
+
+            <input type="text" class="new-todo" placeholder="Add a new task" />
+            <button  class="add-todo" onclick="addTask()">Add</button>
+            <ul id="todo-list">
+                <!-- ToDo items will be dynamically added here -->
+            </ul>
+            <h2 style=" color: #fff;margin-top: 20px;">Done !</h2>
+
+            <ul id="done-list">
+                <!-- ToDo items will be dynamically added here -->
+            </ul>
+        </div>
+    </div>
+        <script src="todo.js" ></script>
+
+</body>
+
+</html>
